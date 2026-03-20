@@ -1,0 +1,198 @@
+/* Основні налаштування сторінки */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f7ff; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Шапка сайту */
+header {
+    background: linear-gradient(135deg, #007bff 0%, #00d4ff 100%); 
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.top-nav {
+    font-weight: 500;
+}
+
+/* Основний контейнер для меню та контенту */
+.wrapper {
+    display: flex;
+    max-width: 1480px;
+    margin: 48px auto;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+/* Бокове меню */
+.sidebar {
+    width: 280px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #0056b3;
+    border-bottom: 2px solid #eef2f7;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 12px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: all 0.3s;
+    display: block;
+}
+
+.sidebar a:hover {
+    color: #007bff;
+    padding-left: 5px;
+}
+
+/* Рекламний блок у меню */
+.promo {
+    margin-top: 30px;
+    background: #fff9e6; 
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #ffcc00;
+    font-size: 0.9em;
+}
+
+/* Основний контент */
+.main-content {
+    flex: 1;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.main-content h2 {
+    color: #0056b3;
+    margin-top: 0;
+}
+
+/* Секція-банер */
+.banner {
+    background-color: #e7f1ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #cce5ff;
+}
+
+/* СІТКА КАРТОК */
+.tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* ТУРИСТИЧНА КАРТКА */
+.tour-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.tour-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,123,255,0.15);
+}
+
+/* Фото всередині картки */
+.tour-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Контейнер для тексту в картці */
+.card-info {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.tour-card h3 {
+    color: #333;
+    margin: 0 0 15px 0;
+    font-size: 1.4em;
+}
+
+.tour-card p {
+    color: #666;
+    font-size: 0.95em;
+    margin-bottom: 20px;
+}
+
+.price {
+    display: block;
+    color: #28a745; 
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-top: auto;
+}
+
+/* Футер */
+footer {
+    background: #f8f9fa;
+    color: #666;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #eef2f7;
+    margin-top: 50px;
+}
+
+.footer-info p {
+    margin: 5px 0;
+}
+
+/* Сторінка "Про сайт" */
+.about-info ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.lab-note {
+    font-size: 0.85em;
+    color: #777;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
